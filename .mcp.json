@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "say-it-native": {
+      "type": "http",
+      "url": "https://sayitnative.com/api/mcp"
+    }
+  }
+}
