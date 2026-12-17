@@ -1,8 +1,8 @@
 {
   "name": "say-it-native",
   "displayName": "Say It Native",
-  "version": "1.0.0",
-  "description": "Practise the language of your Say It Native course with Claude as your teacher: role-plays, gentle corrections and quizzes at your level, built on your learner profile, the reviewed phrase catalogue and your own cards. Phrases you want to keep are saved as cards that wait in the Say It Native app for review.",
+  "version": "1.1.0",
+  "description": "Practise the language of your Say It Native course with Claude as your teacher: role-plays you can also speak aloud, gentle corrections and quizzes at your level, built on your learner profile, the reviewed phrase catalogue and your own cards. Phrases you want to keep are saved as cards that wait in the Say It Native app for review.",
   "author": {
     "name": "Say It Native",
     "url": "https://sayitnative.com"
